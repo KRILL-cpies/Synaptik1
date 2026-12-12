@@ -1,0 +1,127 @@
+{
+  "active_days_before_purchase_for_connected_buyers": {
+    "n": 855,
+    "p100": 86,
+    "p25": 1,
+    "p50": 4,
+    "p75": 10,
+    "p90": 22,
+    "p95": 33,
+    "p99": 50
+  },
+  "ads_per_matched_day": {
+    "n": 303878,
+    "p100": 1886,
+    "p25": 1,
+    "p50": 2,
+    "p75": 5,
+    "p90": 9,
+    "p95": 13,
+    "p99": 26
+  },
+  "all_august_ad_events": 1273251,
+  "all_buyers_with_pre_purchase_blank_subscription_connection": 5056,
+  "august_proxy_users": 406616,
+  "august_scope": {
+    "August blank subscription rows": 4764048,
+    "August connection rows": 5248691
+  },
+  "connections_per_active_day": {
+    "n": 1576642,
+    "p100": 793,
+    "p25": 1,
+    "p50": 2,
+    "p75": 4,
+    "p90": 6,
+    "p95": 9,
+    "p99": 16
+  },
+  "connections_per_active_user_month": {
+    "n": 406616,
+    "p100": 1605,
+    "p25": 1,
+    "p50": 3,
+    "p75": 9,
+    "p90": 27,
+    "p95": 49,
+    "p99": 136
+  },
+  "engagement_by_daily_connections": {
+    "1": {
+      "days_with_ad": 27243,
+      "user_days": 668340,
+      "with_ad_eligible": 26524,
+      "with_ad_returned_next_day": 11902,
+      "without_ad_eligible": 613219,
+      "without_ad_returned_next_day": 232588
+    },
+    "10+": {
+      "days_with_ad": 53350,
+      "user_days": 72066,
+      "with_ad_eligible": 50593,
+      "with_ad_returned_next_day": 46978,
+      "without_ad_eligible": 17509,
+      "without_ad_returned_next_day": 15321
+    },
+    "2-4": {
+      "days_with_ad": 120013,
+      "user_days": 626718,
+      "with_ad_eligible": 115595,
+      "with_ad_returned_next_day": 73497,
+      "without_ad_eligible": 483244,
+      "without_ad_returned_next_day": 277017
+    },
+    "5-9": {
+      "days_with_ad": 103272,
+      "user_days": 209518,
+      "with_ad_eligible": 99002,
+      "with_ad_returned_next_day": 81963,
+      "without_ad_eligible": 100496,
+      "without_ad_returned_next_day": 77902
+    }
+  },
+  "hours_first_proxy_connection_to_purchase": {
+    "n": 855,
+    "p100": 3342.95,
+    "p25": 45.238,
+    "p50": 227.59,
+    "p75": 785.482,
+    "p90": 1561.089,
+    "p95": 2073.218,
+    "p99": 2625.611
+  },
+  "matched_august_ad_events": 1234710,
+  "no_trial_buyers_signed_up_April_July_and_paid_before_September": 1011,
+  "vpn_logs": {
+    "user_connection_logs_03_04_26.csv": {
+      "first_date": "2026-03-01",
+      "last_date": "2026-04-30",
+      "rows": 1506150
+    },
+    "user_connection_logs_05_26.csv": {
+      "first_date": "2026-05-01",
+      "last_date": "2026-05-31",
+      "rows": 997914
+    },
+    "user_connection_logs_06_26.csv": {
+      "first_date": "2026-06-01",
+      "last_date": "2026-06-30",
+      "rows": 2425983
+    },
+    "user_connection_logs_07_26.csv": {
+      "first_date": "2026-07-01",
+      "last_date": "2026-07-31",
+      "rows": 3295038
+    },
+    "user_connection_logs_08_26.csv": {
+      "first_date": "2026-08-01",
+      "last_date": "2026-08-31",
+      "rows": 5248691
+    },
+    "user_connection_logs_09_26.csv": {
+      "first_date": "2026-09-01",
+      "last_date": "2026-09-29",
+      "rows": 7959312
+    }
+  }
+}

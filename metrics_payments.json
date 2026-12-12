@@ -1,0 +1,142 @@
+{
+  "accounts_flagged_by_both_ids": 0,
+  "appmetrica_repeats": {
+    "accounts in <=7d pairs": 0,
+    "adjacent pairs 48-168h": 0,
+    "adjacent pairs <=7d": 0,
+    "shared IDs": 0
+  },
+  "buyers_registered_April_July": {
+    "no trial recorded": 1114,
+    "trial after or simultaneous": 25,
+    "trial before purchase": 3761
+  },
+  "coverage": {
+    "negative signup to purchase": 4412,
+    "no trial recorded": 6701,
+    "trial after or simultaneous": 145,
+    "trial before purchase": 12438,
+    "users": 1844880
+  },
+  "failed_transaction_reasons": {
+    "call_issuer": 60,
+    "fraud_suspected": 3,
+    "general_decline": 286,
+    "insufficient_funds": 5681,
+    "invalid_card_number": 8,
+    "issuer_unavailable": 9,
+    "payment_method_limit_exceeded": 71,
+    "payment_method_restricted": 100,
+    "permission_revoked": 633,
+    "reason unavailable": 47076
+  },
+  "first_failed_nontrial_order_recovery": {
+    "changed provider": 3,
+    "failed first": 12772,
+    "paid within 24h": 2052,
+    "paid within 7 days": 3063,
+    "same provider": 3060
+  },
+  "first_purchase_near_trial_expiry": {
+    "pre_payment=t": 0,
+    "product Lite": 9351,
+    "purchases in 71.9-72.1h": 9354
+  },
+  "first_purchasers": 19284,
+  "latest_order_created_at": "2026-09-29 11:42:30.500979",
+  "negative_signup_to_purchase_by_trial_status": {
+    "no trial recorded": 4269,
+    "trial after or simultaneous": 83,
+    "trial before purchase": 60
+  },
+  "orders": {
+    "failed/f": 37856,
+    "failed/t": 16073,
+    "paid/f": 47744,
+    "paid/t": 22198,
+    "pending/f": 11486,
+    "pending/t": 649
+  },
+  "purchase_in_first_72_trial_hours": 273,
+  "reconciliation": {
+    "failed/other": 53929,
+    "paid/completed": 69686,
+    "paid/other": 256,
+    "pending/other": 12135
+  },
+  "recovery_hours": {
+    "n": 3063,
+    "p100": 167.814,
+    "p25": 0.087,
+    "p50": 4.646,
+    "p75": 47.715,
+    "p90": 82.939,
+    "p95": 116.056,
+    "p99": 153.543
+  },
+  "registration_to_purchase_hours": {
+    "no trial recorded": {
+      "n": 2432,
+      "p100": 12036.019,
+      "p25": 44.507,
+      "p50": 284.061,
+      "p75": 1558.348,
+      "p90": 4316.872,
+      "p95": 6234.194,
+      "p99": 9428.487
+    },
+    "trial after or simultaneous": {
+      "n": 62,
+      "p100": 7327.185,
+      "p25": 70.052,
+      "p50": 304.108,
+      "p75": 1223.857,
+      "p90": 2258.927,
+      "p95": 3866.271,
+      "p99": 6233.048
+    },
+    "trial before purchase": {
+      "n": 12378,
+      "p100": 10614.774,
+      "p25": 69.046,
+      "p50": 71.179,
+      "p75": 362.846,
+      "p90": 1750.911,
+      "p95": 3044.519,
+      "p99": 5879.375
+    }
+  },
+  "server_device_repeats": {
+    "accounts in <=7d pairs": 0,
+    "adjacent pairs 48-168h": 0,
+    "adjacent pairs <=7d": 0,
+    "shared IDs": 0
+  },
+  "transactions": {
+    "completed": 69686,
+    "failed": 53927,
+    "pending": 1250
+  },
+  "trial_accounts": 22198,
+  "trial_accounts_with_any_device_session": 22198,
+  "trial_accounts_with_device_session_near_trial": 22192,
+  "trial_marker_with_appmetrica_device_id": 0,
+  "trial_session_timezone_suffixes": {
+    "+03": 218463
+  },
+  "trial_source_overlap": {
+    "both": 22192,
+    "marker only": 5,
+    "order only": 1
+  },
+  "trial_to_purchase_hours": {
+    "n": 12438,
+    "p100": 6872.083,
+    "p25": 72.006,
+    "p50": 72.012,
+    "p75": 72.02,
+    "p90": 122.436,
+    "p95": 283.22,
+    "p99": 1460.934
+  }
+}

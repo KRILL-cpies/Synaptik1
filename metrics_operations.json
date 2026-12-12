@@ -1,0 +1,9 @@
+{
+  "SSH authentication": 13,
+  "connection reset": 2,
+  "connection timeout": 3,
+  "host remark length": 3,
+  "no written error": 358,
+  "node response decoding": 3,
+  "other written error": 5
+}
