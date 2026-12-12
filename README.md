@@ -1,1 +1,0 @@
-# Synaptik1
